@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "REPLACE_WITH_TERRAFORM_STATE_BUCKET"
+    bucket       = "my-terraform-multistate-bucket"
     key          = "terraform-multi-env/qa/terraform.tfstate"
     region       = "us-east-1"
     encrypt      = true
