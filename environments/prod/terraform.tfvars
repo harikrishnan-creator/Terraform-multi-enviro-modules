@@ -1,0 +1,17 @@
+aws_region                    = "us-east-1"
+environment                   = "prod"
+vpc_cidr                      = "10.30.0.0/16"
+public_subnet_cidr            = "10.30.1.0/24"
+private_subnet_cidrs          = ["10.30.11.0/24", "10.30.12.0/24"]
+availability_zones            = ["us-east-1a", "us-east-1b"]
+ami_id                        = "ami-REPLACE_WITH_VALID_AMI_ID"
+instance_type                 = "t3.medium"
+ssh_ingress_cidr              = ""
+key_name                      = null
+db_name                       = "appdb"
+db_username                   = "appadmin"
+db_instance_class             = "db.t3.small"
+db_allocated_storage          = 50
+db_deletion_protection        = true
+db_skip_final_snapshot        = false
+db_final_snapshot_identifier  = "replace-with-unique-prod-final-snapshot"
