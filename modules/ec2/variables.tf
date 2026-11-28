@@ -1,7 +1,29 @@
-variable "name" { type = string }
-variable "ami_id" { type = string }
-variable "instance_type" { type = string }
-variable "subnet_id" { type = string }
-variable "vpc_id" { type = string }
-variable "ssh_ingress_cidr" { type = string; default = "" }
-variable "key_name" { type = string; default = null }
+variable "name" {
+  type = string
+}
+
+variable "ami_id" {
+  type = string
+}
+
+variable "instance_type" {
+  type = string
+}
+
+variable "subnet_id" {
+  type = string
+}
+
+variable "vpc_id" {
+  type = string
+}
+
+variable "ssh_ingress_cidr" {
+  type    = string
+  default = ""
+}
+
+variable "key_name" {
+  type    = string
+  default = null
+}
