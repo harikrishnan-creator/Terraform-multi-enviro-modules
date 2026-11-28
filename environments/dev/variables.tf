@@ -61,3 +61,4 @@ variable "db_instance_class" {
 
 variable "db_allocated_storage" {
   type = number
+}
