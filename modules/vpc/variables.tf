@@ -30,3 +30,4 @@ variable "availability_zones" {
 
     error_message = "Provide at least two availability zones and one zone per private subnet."
   }
+}

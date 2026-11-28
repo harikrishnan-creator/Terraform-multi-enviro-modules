@@ -62,3 +62,18 @@ variable "db_instance_class" {
 variable "db_allocated_storage" {
   type = number
 }
+
+variable "db_deletion_protection" {
+  type    = bool
+  default = false
+}
+
+variable "db_skip_final_snapshot" {
+  type    = bool
+  default = true
+}
+
+variable "db_final_snapshot_identifier" {
+  type    = string
+  default = null
+}
