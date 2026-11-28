@@ -65,5 +65,4 @@ variable "db_allocated_storage" {
 
 variable "db_deletion_protection" {
   type    = bool
-  default = 
 }
