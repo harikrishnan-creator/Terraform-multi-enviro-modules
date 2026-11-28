@@ -51,5 +51,18 @@ variable "db_username" {
 }
 
 variable "db_password" {
-type = string
+  type      = string
+  sensitive = true
+}
+
+variable "db_instance_class" {
+  type = string
+}
+
+variable "db_allocated_storage" {
+  type = number
+}
+
+variable "db_deletion_protection" {
+  type    = bool
 }
